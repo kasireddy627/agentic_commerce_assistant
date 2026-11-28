@@ -1,0 +1,168 @@
+[
+  {
+    "product_id": "LAP101",
+    "name": "AeroBook Pro 14",
+    "category": "laptop",
+    "brand": "AeroTech",
+    "price": 55000,
+    "currency": "INR",
+    "description": "Lightweight 14-inch laptop for everyday productivity and coding.",
+    "specs": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "processor": "Intel Core i5 13th Gen",
+      "display_inch": 14.0
+    },
+    "rating": 4.6,
+    "review_count": 820,
+    "review_summary": "Strong battery life, crisp display, and quiet thermals."
+  },
+  {
+    "product_id": "LAP102",
+    "name": "Zenith WorkMate 15",
+    "category": "laptop",
+    "brand": "Zenith",
+    "price": 58500,
+    "currency": "INR",
+    "description": "15.6-inch productivity laptop with anti-glare IPS panel.",
+    "specs": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "processor": "AMD Ryzen 5 7530U",
+      "display_inch": 15.6
+    },
+    "rating": 4.4,
+    "review_count": 540,
+    "review_summary": "Comfortable keyboard and solid multitasking performance."
+  },
+  {
+    "product_id": "LAP103",
+    "name": "NovaLite Ultra 14",
+    "category": "laptop",
+    "brand": "Nova",
+    "price": 52000,
+    "currency": "INR",
+    "description": "Slim aluminum ultrabook built for students and remote work.",
+    "specs": {
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "SSD",
+      "processor": "Intel Core i5 12th Gen",
+      "display_inch": 14.0
+    },
+    "rating": 4.3,
+    "review_count": 410,
+    "review_summary": "Great value for money and fast SSD boot times."
+  },
+  {
+    "product_id": "LAP104",
+    "name": "Titan Creator 16",
+    "category": "laptop",
+    "brand": "Titan",
+    "price": 89000,
+    "currency": "INR",
+    "description": "High-performance creator laptop with dedicated graphics.",
+    "specs": {
+      "ram_gb": 32,
+      "storage_gb": 1024,
+      "storage_type": "NVMe SSD",
+      "processor": "Intel Core i7 13th Gen",
+      "display_inch": 16.0
+    },
+    "rating": 4.8,
+    "review_count": 310,
+    "review_summary": "Handles video editing and heavy builds effortlessly."
+  },
+  {
+    "product_id": "PHN201",
+    "name": "PixelWave 8",
+    "category": "smartphone",
+    "brand": "WaveMobile",
+    "price": 34999,
+    "currency": "INR",
+    "description": "5G smartphone with flagship-grade camera and 120Hz OLED screen.",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "battery_mah": 5000,
+      "display_inch": 6.4
+    },
+    "rating": 4.5,
+    "review_count": 1240,
+    "review_summary": "Excellent low-light photos and clean software experience."
+  },
+  {
+    "product_id": "PHN202",
+    "name": "Velocity X5 Pro",
+    "category": "smartphone",
+    "brand": "Velocity",
+    "price": 28999,
+    "currency": "INR",
+    "description": "Fast-charging 5G phone tuned for gaming and media.",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "battery_mah": 5500,
+      "display_inch": 6.7
+    },
+    "rating": 4.3,
+    "review_count": 890,
+    "review_summary": "All-day battery and very smooth 120Hz display."
+  },
+  {
+    "product_id": "PHN203",
+    "name": "Aura Compact 5G",
+    "category": "smartphone",
+    "brand": "Aura",
+    "price": 31500,
+    "currency": "INR",
+    "description": "Pocket-friendly 5G phone with wireless charging.",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 4500,
+      "display_inch": 6.1
+    },
+    "rating": 4.2,
+    "review_count": 370,
+    "review_summary": "Easy one-hand use and reliable everyday performance."
+  },
+  {
+    "product_id": "AUD301",
+    "name": "SoundPulse ANC Studio",
+    "category": "headphones",
+    "brand": "SoundPulse",
+    "price": 12999,
+    "currency": "INR",
+    "description": "Wireless over-ear headphones with hybrid active noise cancellation.",
+    "specs": {
+      "anc": true,
+      "battery_hours": 40,
+      "bluetooth": "5.3",
+      "type": "over-ear"
+    },
+    "rating": 4.7,
+    "review_count": 960,
+    "review_summary": "Deep noise cancellation and plush earcups for long flights."
+  },
+  {
+    "product_id": "AUD302",
+    "name": "EchoAir Lite ANC",
+    "category": "headphones",
+    "brand": "EchoAir",
+    "price": 7499,
+    "currency": "INR",
+    "description": "Lightweight wireless ANC headphones with multipoint Bluetooth.",
+    "specs": {
+      "anc": true,
+      "battery_hours": 32,
+      "bluetooth": "5.3",
+      "type": "over-ear"
+    },
+    "rating": 4.4,
+    "review_count": 615,
+    "review_summary": "Great call clarity and easy laptop-to-phone switching."
+  }
+]

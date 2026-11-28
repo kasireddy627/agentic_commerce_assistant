@@ -1,0 +1,4 @@
+tests/
+aca_v/
+.env
+data/ecommerce.db
