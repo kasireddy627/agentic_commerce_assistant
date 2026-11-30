@@ -164,5 +164,1805 @@
     "rating": 4.4,
     "review_count": 615,
     "review_summary": "Great call clarity and easy laptop-to-phone switching."
+  },
+  {
+    "product_id": "ELG401",
+    "name": "PulseFit AMOLED Smartwatch",
+    "category": "electronics_gadgets",
+    "brand": "FitPulse",
+    "price": 4999,
+    "currency": "INR",
+    "description": "1.43-inch AMOLED smartwatch with Bluetooth calling and SpO2.",
+    "specs": {
+      "display_inch": 1.43,
+      "battery_days": 10,
+      "water_resistant": "IP68",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "rating": 4.5,
+    "review_count": 1120,
+    "review_summary": "Bright screen and accurate step tracking."
+  },
+  {
+    "product_id": "ELG402",
+    "name": "TabPro 11 Wi-Fi Tablet",
+    "category": "electronics_gadgets",
+    "brand": "Nova",
+    "price": 24999,
+    "currency": "INR",
+    "description": "11-inch 2K display tablet with 8GB RAM and stylus support.",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "display_inch": 11.0,
+      "battery_mah": 8000
+    },
+    "rating": 4.6,
+    "review_count": 640,
+    "review_summary": "Smooth media streaming and note-taking."
+  },
+  {
+    "product_id": "ELG403",
+    "name": "VoltMax 20000mAh Power Bank",
+    "category": "electronics_gadgets",
+    "brand": "VoltMax",
+    "price": 2199,
+    "currency": "INR",
+    "description": "22.5W fast-charging dual USB-C power bank.",
+    "specs": {
+      "capacity_mah": 20000,
+      "wattage": 22.5,
+      "ports": 3,
+      "fast_charge": true
+    },
+    "rating": 4.4,
+    "review_count": 2310,
+    "review_summary": "Charges phones multiple times on trips."
+  },
+  {
+    "product_id": "ELG404",
+    "name": "BoomBox Mini Bluetooth Speaker",
+    "category": "electronics_gadgets",
+    "brand": "SoundPulse",
+    "price": 3499,
+    "currency": "INR",
+    "description": "20W portable waterproof speaker with 16-hour playtime.",
+    "specs": {
+      "wattage": 20,
+      "battery_hours": 16,
+      "water_resistant": "IPX7",
+      "bluetooth": "5.3"
+    },
+    "rating": 4.5,
+    "review_count": 890,
+    "review_summary": "Punchy bass for outdoor use."
+  },
+  {
+    "product_id": "ELG405",
+    "name": "ViewSharp 27 4K Monitor",
+    "category": "electronics_gadgets",
+    "brand": "ViewSharp",
+    "price": 26500,
+    "currency": "INR",
+    "description": "27-inch IPS 4K UHD monitor with USB-C 65W power delivery.",
+    "specs": {
+      "display_inch": 27.0,
+      "resolution": "4K UHD",
+      "panel": "IPS",
+      "refresh_hz": 60
+    },
+    "rating": 4.7,
+    "review_count": 430,
+    "review_summary": "Sharp text and accurate colors for work."
+  },
+  {
+    "product_id": "ELG406",
+    "name": "KeyCraft Mechanical Keyboard",
+    "category": "electronics_gadgets",
+    "brand": "KeyCraft",
+    "price": 4599,
+    "currency": "INR",
+    "description": "Hot-swappable 75% wireless mechanical keyboard with tactile switches.",
+    "specs": {
+      "layout": "75%",
+      "connectivity": "Tri-mode",
+      "backlit": true,
+      "switch_type": "Tactile"
+    },
+    "rating": 4.6,
+    "review_count": 520,
+    "review_summary": "Great typing feel and solid build."
+  },
+  {
+    "product_id": "ELG407",
+    "name": "GlidePro Ergonomic Wireless Mouse",
+    "category": "electronics_gadgets",
+    "brand": "GlidePro",
+    "price": 2499,
+    "currency": "INR",
+    "description": "Silent multi-device wireless mouse with 4000 DPI sensor.",
+    "specs": {
+      "dpi": 4000,
+      "connectivity": "Bluetooth + 2.4GHz",
+      "rechargeable": true,
+      "buttons": 6
+    },
+    "rating": 4.5,
+    "review_count": 780,
+    "review_summary": "Comfortable grip for all-day coding."
+  },
+  {
+    "product_id": "ELG408",
+    "name": "SwiftDrive 1TB Portable SSD",
+    "category": "electronics_gadgets",
+    "brand": "SwiftStore",
+    "price": 7999,
+    "currency": "INR",
+    "description": "USB 3.2 Gen 2 rugged external SSD up to 1050 MB/s.",
+    "specs": {
+      "storage_gb": 1000,
+      "interface": "USB-C 3.2",
+      "read_mbps": 1050,
+      "shock_resistant": true
+    },
+    "rating": 4.8,
+    "review_count": 950,
+    "review_summary": "Super fast file transfers and compact."
+  },
+  {
+    "product_id": "ELG409",
+    "name": "StreamCam Full HD Webcam",
+    "category": "electronics_gadgets",
+    "brand": "OptiLens",
+    "price": 3299,
+    "currency": "INR",
+    "description": "1080p 60fps webcam with dual noise-reducing mics and privacy cover.",
+    "specs": {
+      "resolution": "1080p",
+      "fps": 60,
+      "mic": "Dual stereo",
+      "mount": "Clip + Tripod"
+    },
+    "rating": 4.3,
+    "review_count": 410,
+    "review_summary": "Clear video in low light for meetings."
+  },
+  {
+    "product_id": "ELG410",
+    "name": "NetMesh AX3000 Wi-Fi 6 Router",
+    "category": "electronics_gadgets",
+    "brand": "NetWave",
+    "price": 5499,
+    "currency": "INR",
+    "description": "Dual-band gigabit Wi-Fi 6 router covering up to 2500 sq ft.",
+    "specs": {
+      "wifi_standard": "Wi-Fi 6",
+      "speed_mbps": 3000,
+      "bands": "Dual-band",
+      "lan_ports": 4
+    },
+    "rating": 4.5,
+    "review_count": 670,
+    "review_summary": "Stable speeds across multiple rooms."
+  },
+  {
+    "product_id": "ELG411",
+    "name": "PaperLight E-Reader 6.8",
+    "category": "electronics_gadgets",
+    "brand": "ReadEase",
+    "price": 13999,
+    "currency": "INR",
+    "description": "Glare-free 300 PPI e-reader with adjustable warm front light.",
+    "specs": {
+      "display_inch": 6.8,
+      "storage_gb": 16,
+      "water_resistant": "IPX8",
+      "backlight": "Warm + Cool"
+    },
+    "rating": 4.7,
+    "review_count": 1050,
+    "review_summary": "Easy on the eyes and weeks of battery."
+  },
+  {
+    "product_id": "ELG412",
+    "name": "CastStick 4K Streaming Dongle",
+    "category": "electronics_gadgets",
+    "brand": "StreamBox",
+    "price": 4299,
+    "currency": "INR",
+    "description": "4K HDR streaming stick with Dolby Atmos and voice remote.",
+    "specs": {
+      "resolution": "4K HDR",
+      "storage_gb": 16,
+      "wifi": "Wi-Fi 6",
+      "voice_remote": true
+    },
+    "rating": 4.4,
+    "review_count": 1520,
+    "review_summary": "Fast UI and crisp 4K playback."
+  },
+  {
+    "product_id": "ELG413",
+    "name": "SnapGimbal 3-Axis Stabilizer",
+    "category": "electronics_gadgets",
+    "brand": "SteadyCam",
+    "price": 8499,
+    "currency": "INR",
+    "description": "Foldable smartphone gimbal with AI subject tracking.",
+    "specs": {
+      "axes": 3,
+      "battery_hours": 12,
+      "payload_g": 280,
+      "foldable": true
+    },
+    "rating": 4.5,
+    "review_count": 320,
+    "review_summary": "Smooth cinematic walking shots."
+  },
+  {
+    "product_id": "ELG414",
+    "name": "ChargeDock 3-in-1 Wireless Pad",
+    "category": "electronics_gadgets",
+    "brand": "VoltMax",
+    "price": 2999,
+    "currency": "INR",
+    "description": "15W magnetic wireless charger for phone, watch, and earbuds.",
+    "specs": {
+      "wattage": 15,
+      "devices": 3,
+      "connector": "USB-C",
+      "foldable": true
+    },
+    "rating": 4.3,
+    "review_count": 480,
+    "review_summary": "Declutters bedside charging cables."
+  },
+  {
+    "product_id": "ELG415",
+    "name": "SoundBar 120W Home Audio",
+    "category": "electronics_gadgets",
+    "brand": "SoundPulse",
+    "price": 9999,
+    "currency": "INR",
+    "description": "2.1 channel Bluetooth soundbar with wired subwoofer.",
+    "specs": {
+      "wattage": 120,
+      "channels": "2.1",
+      "hdmi_arc": true,
+      "bluetooth": "5.2"
+    },
+    "rating": 4.4,
+    "review_count": 610,
+    "review_summary": "Big upgrade over built-in TV speakers."
+  },
+  {
+    "product_id": "ELG416",
+    "name": "DashCam Pro 2K Car Camera",
+    "category": "electronics_gadgets",
+    "brand": "RoadEye",
+    "price": 5999,
+    "currency": "INR",
+    "description": "1440p dashcam with night vision, GPS logger, and loop recording.",
+    "specs": {
+      "resolution": "2K QHD",
+      "gps": true,
+      "night_vision": true,
+      "max_sd_gb": 256
+    },
+    "rating": 4.5,
+    "review_count": 390,
+    "review_summary": "Sharp license-plate capture at night."
+  },
+  {
+    "product_id": "ELG417",
+    "name": "SmartPlug 16A Energy Monitor",
+    "category": "electronics_gadgets",
+    "brand": "HomeSync",
+    "price": 999,
+    "currency": "INR",
+    "description": "Wi-Fi smart plug for heavy appliances with real-time power tracking.",
+    "specs": {
+      "max_amp": 16,
+      "wifi": "2.4GHz",
+      "voice_control": true,
+      "energy_monitor": true
+    },
+    "rating": 4.4,
+    "review_count": 1840,
+    "review_summary": "Reliable scheduling for geysers and ACs."
+  },
+  {
+    "product_id": "ELG418",
+    "name": "VRPlay Standalone Headset",
+    "category": "electronics_gadgets",
+    "brand": "VisionX",
+    "price": 34999,
+    "currency": "INR",
+    "description": "128GB standalone VR headset with dual 4K+ pancake lenses.",
+    "specs": {
+      "storage_gb": 128,
+      "refresh_hz": 90,
+      "controllers": 2,
+      "wireless": true
+    },
+    "rating": 4.6,
+    "review_count": 275,
+    "review_summary": "Immersive gaming with sharp optics."
+  },
+  {
+    "product_id": "ELG419",
+    "name": "PrintJet Wireless InkTank",
+    "category": "electronics_gadgets",
+    "brand": "PrintEase",
+    "price": 14499,
+    "currency": "INR",
+    "description": "All-in-one Wi-Fi color ink tank printer, scanner, and copier.",
+    "specs": {
+      "functions": "Print/Scan/Copy",
+      "connectivity": "Wi-Fi + USB",
+      "duplex": true,
+      "ink_type": "Refillable Tank"
+    },
+    "rating": 4.3,
+    "review_count": 730,
+    "review_summary": "Very low per-page printing cost."
+  },
+  {
+    "product_id": "ELG420",
+    "name": "HubPro 7-in-1 USB-C Adapter",
+    "category": "electronics_gadgets",
+    "brand": "SwiftStore",
+    "price": 1899,
+    "currency": "INR",
+    "description": "Aluminum USB-C hub with 4K HDMI, 100W PD, SD/TF, and USB 3.0.",
+    "specs": {
+      "ports": 7,
+      "hdmi": "4K@60Hz",
+      "pd_wattage": 100,
+      "material": "Aluminum"
+    },
+    "rating": 4.6,
+    "review_count": 1340,
+    "review_summary": "Essential companion for ultrabooks."
+  },
+  {
+    "product_id": "HHA501",
+    "name": "FrostGuard 260L Double Door Refrigerator",
+    "category": "household_appliances",
+    "brand": "CoolHome",
+    "price": 26490,
+    "currency": "INR",
+    "description": "Frost-free 260L inverter refrigerator with convertible freezer.",
+    "specs": {
+      "appliance_type": "refrigerator",
+      "capacity_liters": 260,
+      "energy_rating": "3 Star",
+      "inverter": true
+    },
+    "rating": 4.5,
+    "review_count": 920,
+    "review_summary": "Quiet compressor and spacious vegetable box."
+  },
+  {
+    "product_id": "HHA502",
+    "name": "ArcticCool 340L Smart Refrigerator",
+    "category": "household_appliances",
+    "brand": "CoolHome",
+    "price": 36990,
+    "currency": "INR",
+    "description": "340L frost-free double door fridge with digital temperature panel.",
+    "specs": {
+      "appliance_type": "refrigerator",
+      "capacity_liters": 340,
+      "energy_rating": "4 Star",
+      "inverter": true
+    },
+    "rating": 4.6,
+    "review_count": 540,
+    "review_summary": "Uniform cooling and sleek brushed steel finish."
+  },
+  {
+    "product_id": "HHA503",
+    "name": "FreshMini 190L Single Door Refrigerator",
+    "category": "household_appliances",
+    "brand": "ChillAir",
+    "price": 15990,
+    "currency": "INR",
+    "description": "Compact 190L direct-cool refrigerator with base drawer.",
+    "specs": {
+      "appliance_type": "refrigerator",
+      "capacity_liters": 190,
+      "energy_rating": "4 Star",
+      "inverter": true
+    },
+    "rating": 4.4,
+    "review_count": 1180,
+    "review_summary": "Ideal for singles and small families."
+  },
+  {
+    "product_id": "HHA504",
+    "name": "MegaSide 580L Side-by-Side Refrigerator",
+    "category": "household_appliances",
+    "brand": "ArcticPro",
+    "price": 62990,
+    "currency": "INR",
+    "description": "580L side-by-side refrigerator with water dispenser and twin cooling.",
+    "specs": {
+      "appliance_type": "refrigerator",
+      "capacity_liters": 580,
+      "energy_rating": "3 Star",
+      "inverter": true
+    },
+    "rating": 4.7,
+    "review_count": 290,
+    "review_summary": "Massive storage and fast ice making."
+  },
+  {
+    "product_id": "HHA505",
+    "name": "SpinCare 7kg Front Load Washing Machine",
+    "category": "household_appliances",
+    "brand": "WashPro",
+    "price": 29990,
+    "currency": "INR",
+    "description": "7kg 1200 RPM front-load washer with steam hygiene and heater.",
+    "specs": {
+      "appliance_type": "washing_machine",
+      "capacity_kg": 7.0,
+      "load_type": "front_load",
+      "rpm": 1200
+    },
+    "rating": 4.6,
+    "review_count": 860,
+    "review_summary": "Gentle on clothes and low water usage."
+  },
+  {
+    "product_id": "HHA506",
+    "name": "AquaWash 8kg Front Load Washing Machine",
+    "category": "household_appliances",
+    "brand": "WashPro",
+    "price": 35490,
+    "currency": "INR",
+    "description": "8kg AI direct-drive front-load washer with 14 wash programs.",
+    "specs": {
+      "appliance_type": "washing_machine",
+      "capacity_kg": 8.0,
+      "load_type": "front_load",
+      "rpm": 1400
+    },
+    "rating": 4.7,
+    "review_count": 610,
+    "review_summary": "Very quiet spin cycle and thorough cleaning."
+  },
+  {
+    "product_id": "HHA507",
+    "name": "QuickSpin 6.5kg Top Load Washing Machine",
+    "category": "household_appliances",
+    "brand": "SpinTech",
+    "price": 16490,
+    "currency": "INR",
+    "description": "6.5kg fully automatic top-load washer with magic lint filter.",
+    "specs": {
+      "appliance_type": "washing_machine",
+      "capacity_kg": 6.5,
+      "load_type": "top_load",
+      "rpm": 720
+    },
+    "rating": 4.4,
+    "review_count": 1420,
+    "review_summary": "Simple one-touch wash for daily laundry."
+  },
+  {
+    "product_id": "HHA508",
+    "name": "TwinTub 7.5kg Semi-Automatic Washer",
+    "category": "household_appliances",
+    "brand": "SpinTech",
+    "price": 11990,
+    "currency": "INR",
+    "description": "7.5kg rust-proof semi-automatic washing machine with air dryer.",
+    "specs": {
+      "appliance_type": "washing_machine",
+      "capacity_kg": 7.5,
+      "load_type": "semi_automatic",
+      "rpm": 1300
+    },
+    "rating": 4.3,
+    "review_count": 980,
+    "review_summary": "Fast wash cycles and low electricity use."
+  },
+  {
+    "product_id": "HHA509",
+    "name": "ConvectChef 28L Convection Microwave",
+    "category": "household_appliances",
+    "brand": "KitchenCraft",
+    "price": 12490,
+    "currency": "INR",
+    "description": "28L convection microwave oven with rotisserie and 101 auto menus.",
+    "specs": {
+      "appliance_type": "microwave",
+      "capacity_liters": 28,
+      "wattage": 900,
+      "convection": true
+    },
+    "rating": 4.5,
+    "review_count": 740,
+    "review_summary": "Great for baking, grilling, and reheating."
+  },
+  {
+    "product_id": "HHA510",
+    "name": "SoloHeat 20L Microwave Oven",
+    "category": "household_appliances",
+    "brand": "KitchenCraft",
+    "price": 6490,
+    "currency": "INR",
+    "description": "Compact 20L solo microwave with mechanical dials.",
+    "specs": {
+      "appliance_type": "microwave",
+      "capacity_liters": 20,
+      "wattage": 700,
+      "convection": false
+    },
+    "rating": 4.3,
+    "review_count": 1100,
+    "review_summary": "Reliable everyday reheating."
+  },
+  {
+    "product_id": "HHA511",
+    "name": "PureBreeze HEPA Air Purifier",
+    "category": "household_appliances",
+    "brand": "CleanAir",
+    "price": 11499,
+    "currency": "INR",
+    "description": "True H13 HEPA air purifier covering 450 sq ft with AQI display.",
+    "specs": {
+      "appliance_type": "air_purifier",
+      "coverage_sqft": 450,
+      "filter": "H13 HEPA",
+      "cadr_m3h": 380
+    },
+    "rating": 4.6,
+    "review_count": 670,
+    "review_summary": "Noticeably reduces dust and allergens."
+  },
+  {
+    "product_id": "HHA512",
+    "name": "RoboSweep Wi-Fi Robot Vacuum",
+    "category": "household_appliances",
+    "brand": "CleanBot",
+    "price": 21999,
+    "currency": "INR",
+    "description": "2-in-1 LiDAR robot vacuum and mop with 4000Pa suction.",
+    "specs": {
+      "appliance_type": "vacuum_cleaner",
+      "suction_pa": 4000,
+      "mop": true,
+      "battery_min": 150
+    },
+    "rating": 4.5,
+    "review_count": 510,
+    "review_summary": "Maps rooms accurately and handles pet hair."
+  },
+  {
+    "product_id": "HHA513",
+    "name": "CycloneStick Cordless Vacuum",
+    "category": "household_appliances",
+    "brand": "CleanBot",
+    "price": 13999,
+    "currency": "INR",
+    "description": "Lightweight cordless stick vacuum with HEPA filtration.",
+    "specs": {
+      "appliance_type": "vacuum_cleaner",
+      "wattage": 350,
+      "cordless": true,
+      "battery_min": 45
+    },
+    "rating": 4.4,
+    "review_count": 380,
+    "review_summary": "Easy to maneuver on stairs and sofas."
+  },
+  {
+    "product_id": "HHA514",
+    "name": "BreezeMax 1.5 Ton 5-Star Split AC",
+    "category": "household_appliances",
+    "brand": "ChillAir",
+    "price": 41990,
+    "currency": "INR",
+    "description": "1.5 Ton 5-Star inverter split AC with 100% copper condenser.",
+    "specs": {
+      "appliance_type": "air_conditioner",
+      "tonnage": 1.5,
+      "energy_rating": "5 Star",
+      "inverter": true
+    },
+    "rating": 4.6,
+    "review_count": 830,
+    "review_summary": "Cools fast even in 45C summers."
+  },
+  {
+    "product_id": "HHA515",
+    "name": "DishSpark 13-Place Dishwasher",
+    "category": "household_appliances",
+    "brand": "WashPro",
+    "price": 34990,
+    "currency": "INR",
+    "description": "13-place setting freestanding dishwasher with intensive kadhai mode.",
+    "specs": {
+      "appliance_type": "dishwasher",
+      "place_settings": 13,
+      "programs": 7,
+      "water_liters": 10
+    },
+    "rating": 4.5,
+    "review_count": 460,
+    "review_summary": "Handles oily Indian cookware cleanly."
+  },
+  {
+    "product_id": "HHA516",
+    "name": "HydroPure RO+UV Water Purifier",
+    "category": "household_appliances",
+    "brand": "AquaSafe",
+    "price": 12990,
+    "currency": "INR",
+    "description": "8L RO+UV+UF water purifier with mineral booster.",
+    "specs": {
+      "appliance_type": "water_purifier",
+      "capacity_liters": 8,
+      "stages": 7,
+      "technology": "RO+UV+UF"
+    },
+    "rating": 4.5,
+    "review_count": 1590,
+    "review_summary": "Clean taste and easy filter alerts."
+  },
+  {
+    "product_id": "HHA517",
+    "name": "InductCook 2100W Induction Stove",
+    "category": "household_appliances",
+    "brand": "KitchenCraft",
+    "price": 2899,
+    "currency": "INR",
+    "description": "2100W touch-control induction cooktop with 8 Indian presets.",
+    "specs": {
+      "appliance_type": "induction_cooktop",
+      "wattage": 2100,
+      "presets": 8,
+      "auto_shutoff": true
+    },
+    "rating": 4.4,
+    "review_count": 2100,
+    "review_summary": "Boils water quickly and easy to wipe."
+  },
+  {
+    "product_id": "HHA518",
+    "name": "GrindPro 750W Mixer Grinder",
+    "category": "household_appliances",
+    "brand": "SpiceMill",
+    "price": 3999,
+    "currency": "INR",
+    "description": "750W copper-motor mixer grinder with 3 stainless steel jars.",
+    "specs": {
+      "appliance_type": "mixer_grinder",
+      "wattage": 750,
+      "jars": 3,
+      "overload_protector": true
+    },
+    "rating": 4.5,
+    "review_count": 2450,
+    "review_summary": "Handles tough turmeric and dosa batter."
+  },
+  {
+    "product_id": "HHA519",
+    "name": "AirCrisp 5.5L Digital Air Fryer",
+    "category": "household_appliances",
+    "brand": "KitchenCraft",
+    "price": 6999,
+    "currency": "INR",
+    "description": "5.5L stainless-basket air fryer with 10 presets and viewing window.",
+    "specs": {
+      "appliance_type": "air_fryer",
+      "capacity_liters": 5.5,
+      "wattage": 1700,
+      "digital": true
+    },
+    "rating": 4.6,
+    "review_count": 890,
+    "review_summary": "Crispy snacks with minimal oil."
+  },
+  {
+    "product_id": "HHA520",
+    "name": "WarmStream 25L Storage Geyser",
+    "category": "household_appliances",
+    "brand": "ThermoFlow",
+    "price": 8990,
+    "currency": "INR",
+    "description": "25L 5-Star vertical water heater with glass-lined tank.",
+    "specs": {
+      "appliance_type": "water_heater",
+      "capacity_liters": 25,
+      "energy_rating": "5 Star",
+      "pressure_bar": 8
+    },
+    "rating": 4.5,
+    "review_count": 760,
+    "review_summary": "Retains heat well for back-to-back showers."
+  },
+  {
+    "product_id": "MEN601",
+    "name": "Classic Oxford Cotton Shirt",
+    "category": "mens_clothing",
+    "brand": "UrbanThread",
+    "price": 1499,
+    "currency": "INR",
+    "description": "100% combed cotton button-down Oxford shirt in regular fit.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "100% Cotton",
+      "fit": "Regular",
+      "color": "Sky Blue"
+    },
+    "rating": 4.5,
+    "review_count": 620,
+    "review_summary": "Breathable fabric for office and casual wear."
+  },
+  {
+    "product_id": "MEN602",
+    "name": "Slim Fit Stretch Chino Trousers",
+    "category": "mens_clothing",
+    "brand": "UrbanThread",
+    "price": 1799,
+    "currency": "INR",
+    "description": "Twill cotton-elastane chinos with tapered leg.",
+    "specs": {
+      "size": "30/32/34/36",
+      "fabric": "Cotton Elastane",
+      "fit": "Slim",
+      "color": "Khaki"
+    },
+    "rating": 4.4,
+    "review_count": 510,
+    "review_summary": "Comfortable stretch and clean tailoring."
+  },
+  {
+    "product_id": "MEN603",
+    "name": "Essential Crewneck Supima Tee",
+    "category": "mens_clothing",
+    "brand": "ThreadCraft",
+    "price": 799,
+    "currency": "INR",
+    "description": "220 GSM ultra-soft Supima cotton crew-neck t-shirt.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Supima Cotton",
+      "fit": "Regular",
+      "color": "Charcoal"
+    },
+    "rating": 4.6,
+    "review_count": 1340,
+    "review_summary": "Holds shape after multiple washes."
+  },
+  {
+    "product_id": "MEN604",
+    "name": "Selvedge Indigo Slim Jeans",
+    "category": "mens_clothing",
+    "brand": "DenimWorks",
+    "price": 2499,
+    "currency": "INR",
+    "description": "Mid-rise dark indigo denim jeans with 2% stretch.",
+    "specs": {
+      "size": "30/32/34/36",
+      "fabric": "Denim",
+      "fit": "Slim",
+      "color": "Dark Indigo"
+    },
+    "rating": 4.5,
+    "review_count": 890,
+    "review_summary": "Classic wash and durable stitching."
+  },
+  {
+    "product_id": "MEN605",
+    "name": "Tailored Linen Mandarin Shirt",
+    "category": "mens_clothing",
+    "brand": "CoastalWeave",
+    "price": 1899,
+    "currency": "INR",
+    "description": "Breathable linen-cotton blend shirt with mandarin collar.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "Linen Cotton",
+      "fit": "Regular",
+      "color": "Ivory"
+    },
+    "rating": 4.5,
+    "review_count": 340,
+    "review_summary": "Ideal for humid summer days."
+  },
+  {
+    "product_id": "MEN606",
+    "name": "Pique Knit Polo T-Shirt",
+    "category": "mens_clothing",
+    "brand": "ClubLine",
+    "price": 1099,
+    "currency": "INR",
+    "description": "Breathable cotton pique polo with ribbed collar.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Cotton Pique",
+      "fit": "Regular",
+      "color": "Navy"
+    },
+    "rating": 4.4,
+    "review_count": 770,
+    "review_summary": "Smart casual staple."
+  },
+  {
+    "product_id": "MEN607",
+    "name": "Fleece Zip-Up Hoodie",
+    "category": "mens_clothing",
+    "brand": "PeakWear",
+    "price": 1999,
+    "currency": "INR",
+    "description": "320 GSM brushed fleece full-zip hoodie with kangaroo pockets.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "Cotton Fleece",
+      "fit": "Relaxed",
+      "color": "Heather Grey"
+    },
+    "rating": 4.6,
+    "review_count": 910,
+    "review_summary": "Warm and cozy for winter evenings."
+  },
+  {
+    "product_id": "MEN608",
+    "name": "Quilted Lightweight Puffer Jacket",
+    "category": "mens_clothing",
+    "brand": "PeakWear",
+    "price": 3499,
+    "currency": "INR",
+    "description": "Water-repellent nylon puffer jacket with stand collar.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "Nylon",
+      "fit": "Regular",
+      "color": "Olive"
+    },
+    "rating": 4.5,
+    "review_count": 430,
+    "review_summary": "Packs small and blocks wind well."
+  },
+  {
+    "product_id": "MEN609",
+    "name": "Festive Silk-Blend Kurta Set",
+    "category": "mens_clothing",
+    "brand": "VastraHouse",
+    "price": 2799,
+    "currency": "INR",
+    "description": "Embroidered straight kurta with matching churidar pyjama.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "Silk Blend",
+      "fit": "Regular",
+      "color": "Maroon"
+    },
+    "rating": 4.6,
+    "review_count": 560,
+    "review_summary": "Rich festive sheen and comfortable cut."
+  },
+  {
+    "product_id": "MEN610",
+    "name": "Dry-Fit Training Joggers",
+    "category": "mens_clothing",
+    "brand": "ActivePulse",
+    "price": 1299,
+    "currency": "INR",
+    "description": "4-way stretch moisture-wicking joggers with zip pockets.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Polyester Spandex",
+      "fit": "Tapered",
+      "color": "Black"
+    },
+    "rating": 4.5,
+    "review_count": 1120,
+    "review_summary": "Great for gym and running."
+  },
+  {
+    "product_id": "MEN611",
+    "name": "Formal Single-Breasted Blazer",
+    "category": "mens_clothing",
+    "brand": "RaymondStyle",
+    "price": 5499,
+    "currency": "INR",
+    "description": "Two-button notch-lapel formal blazer in wool-poly blend.",
+    "specs": {
+      "size": "38/40/42/44",
+      "fabric": "Poly Wool",
+      "fit": "Tailored",
+      "color": "Midnight Blue"
+    },
+    "rating": 4.6,
+    "review_count": 280,
+    "review_summary": "Sharp drape for interviews and events."
+  },
+  {
+    "product_id": "MEN612",
+    "name": "Checkered Flannel Overshirt",
+    "category": "mens_clothing",
+    "brand": "DenimWorks",
+    "price": 1699,
+    "currency": "INR",
+    "description": "Brushed cotton plaid flannel shirt for layering.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "Brushed Cotton",
+      "fit": "Relaxed",
+      "color": "Red/Black"
+    },
+    "rating": 4.4,
+    "review_count": 490,
+    "review_summary": "Soft texture and sturdy buttons."
+  },
+  {
+    "product_id": "MEN613",
+    "name": "Cargo Utility Cotton Shorts",
+    "category": "mens_clothing",
+    "brand": "TrailGear",
+    "price": 1199,
+    "currency": "INR",
+    "description": "Knee-length 6-pocket cotton twill cargo shorts.",
+    "specs": {
+      "size": "30/32/34/36",
+      "fabric": "Cotton Twill",
+      "fit": "Relaxed",
+      "color": "Sand"
+    },
+    "rating": 4.3,
+    "review_count": 610,
+    "review_summary": "Roomy pockets for weekend travel."
+  },
+  {
+    "product_id": "MEN614",
+    "name": "Merino Blend V-Neck Sweater",
+    "category": "mens_clothing",
+    "brand": "PeakWear",
+    "price": 2299,
+    "currency": "INR",
+    "description": "Fine-knit lightweight V-neck pullover sweater.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "Merino Blend",
+      "fit": "Regular",
+      "color": "Burgundy"
+    },
+    "rating": 4.5,
+    "review_count": 310,
+    "review_summary": "Layers neatly over formal shirts."
+  },
+  {
+    "product_id": "MEN615",
+    "name": "Formal Wrinkle-Free Trouser",
+    "category": "mens_clothing",
+    "brand": "RaymondStyle",
+    "price": 1999,
+    "currency": "INR",
+    "description": "Flat-front wrinkle-resistant office trousers.",
+    "specs": {
+      "size": "30/32/34/36",
+      "fabric": "Poly Viscose",
+      "fit": "Regular",
+      "color": "Charcoal"
+    },
+    "rating": 4.4,
+    "review_count": 530,
+    "review_summary": "Stays crisp through long workdays."
+  },
+  {
+    "product_id": "MEN616",
+    "name": "Graphic Oversized Drop-Shoulder Tee",
+    "category": "mens_clothing",
+    "brand": "StreetVibe",
+    "price": 999,
+    "currency": "INR",
+    "description": "240 GSM pure cotton oversized streetwear t-shirt.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "100% Cotton",
+      "fit": "Oversized",
+      "color": "Off-White"
+    },
+    "rating": 4.5,
+    "review_count": 840,
+    "review_summary": "Heavyweight fabric with clean print."
+  },
+  {
+    "product_id": "MEN617",
+    "name": "Nehru Ethnic Waistcoat Jacket",
+    "category": "mens_clothing",
+    "brand": "VastraHouse",
+    "price": 2199,
+    "currency": "INR",
+    "description": "Sleeveless textured Nehru jacket with pocket square.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "Jacquard",
+      "fit": "Regular",
+      "color": "Beige"
+    },
+    "rating": 4.6,
+    "review_count": 410,
+    "review_summary": "Elevates any plain kurta or shirt."
+  },
+  {
+    "product_id": "MEN618",
+    "name": "Performance Running Tank Top",
+    "category": "mens_clothing",
+    "brand": "ActivePulse",
+    "price": 699,
+    "currency": "INR",
+    "description": "Ultralight mesh-back sleeveless gym and running vest.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Micro Mesh",
+      "fit": "Athletic",
+      "color": "Cobalt"
+    },
+    "rating": 4.3,
+    "review_count": 470,
+    "review_summary": "Dries fast during intense workouts."
+  },
+  {
+    "product_id": "MEN619",
+    "name": "Classic Denim Trucker Jacket",
+    "category": "mens_clothing",
+    "brand": "DenimWorks",
+    "price": 2999,
+    "currency": "INR",
+    "description": "Washed cotton denim jacket with metal shank buttons.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "100% Denim",
+      "fit": "Regular",
+      "color": "Vintage Blue"
+    },
+    "rating": 4.6,
+    "review_count": 680,
+    "review_summary": "Timeless layering piece."
+  },
+  {
+    "product_id": "MEN620",
+    "name": "Cotton Lounge Pyjama Set",
+    "category": "mens_clothing",
+    "brand": "ThreadCraft",
+    "price": 1299,
+    "currency": "INR",
+    "description": "Soft breathable cotton check pyjama and tee sleepwear set.",
+    "specs": {
+      "size": "M/L/XL",
+      "fabric": "100% Cotton",
+      "fit": "Relaxed",
+      "color": "Navy Check"
+    },
+    "rating": 4.5,
+    "review_count": 920,
+    "review_summary": "Very comfortable for warm nights."
+  },
+  {
+    "product_id": "WMN701",
+    "name": "Floral Anarkali Cotton Kurti",
+    "category": "womens_clothing",
+    "brand": "VastraHouse",
+    "price": 1399,
+    "currency": "INR",
+    "description": "Block-printed pure cotton flared Anarkali kurti.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "100% Cotton",
+      "fit": "Flared",
+      "color": "Teal"
+    },
+    "rating": 4.6,
+    "review_count": 1150,
+    "review_summary": "Vibrant print and breathable for daily wear."
+  },
+  {
+    "product_id": "WMN702",
+    "name": "High-Rise Straight Fit Jeans",
+    "category": "womens_clothing",
+    "brand": "DenimWorks",
+    "price": 2299,
+    "currency": "INR",
+    "description": "Ankle-length high-waisted straight denim jeans.",
+    "specs": {
+      "size": "26/28/30/32",
+      "fabric": "Cotton Denim",
+      "fit": "Straight",
+      "color": "Light Wash"
+    },
+    "rating": 4.5,
+    "review_count": 830,
+    "review_summary": "Flattering high waist and soft denim."
+  },
+  {
+    "product_id": "WMN703",
+    "name": "Kanjivaram Art Silk Saree",
+    "category": "womens_clothing",
+    "brand": "HeritageLoom",
+    "price": 4499,
+    "currency": "INR",
+    "description": "Traditional woven art silk saree with zari border and blouse piece.",
+    "specs": {
+      "size": "Free Size",
+      "fabric": "Art Silk",
+      "fit": "Draped",
+      "color": "Crimson Gold"
+    },
+    "rating": 4.7,
+    "review_count": 690,
+    "review_summary": "Rich border work for weddings and festivals."
+  },
+  {
+    "product_id": "WMN704",
+    "name": "Wrap Midi Summer Dress",
+    "category": "womens_clothing",
+    "brand": "BloomWear",
+    "price": 1899,
+    "currency": "INR",
+    "description": "V-neck floral wrap midi dress with flutter sleeves.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Viscose Rayon",
+      "fit": "A-Line",
+      "color": "Sage Green"
+    },
+    "rating": 4.5,
+    "review_count": 740,
+    "review_summary": "Flowy drape and adjustable waist tie."
+  },
+  {
+    "product_id": "WMN705",
+    "name": "Satin Button-Down Work Shirt",
+    "category": "womens_clothing",
+    "brand": "UrbanThread",
+    "price": 1599,
+    "currency": "INR",
+    "description": "Lustrous satin-finish collared blouse for office wear.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Poly Satin",
+      "fit": "Regular",
+      "color": "Champagne"
+    },
+    "rating": 4.4,
+    "review_count": 420,
+    "review_summary": "Polished look under blazers."
+  },
+  {
+    "product_id": "WMN706",
+    "name": "Chikankari Straight Kurta Set",
+    "category": "womens_clothing",
+    "brand": "VastraHouse",
+    "price": 2499,
+    "currency": "INR",
+    "description": "Lucknowi embroidered cotton kurta with palazzo pants.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Cotton Mulmul",
+      "fit": "Straight",
+      "color": "Pastel Pink"
+    },
+    "rating": 4.7,
+    "review_count": 980,
+    "review_summary": "Delicate embroidery and airy lining."
+  },
+  {
+    "product_id": "WMN707",
+    "name": "High-Waist Sculpt Yoga Leggings",
+    "category": "womens_clothing",
+    "brand": "ActivePulse",
+    "price": 1399,
+    "currency": "INR",
+    "description": "Squat-proof 4-way stretch high-rise leggings with side phone pocket.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Nylon Spandex",
+      "fit": "Compression",
+      "color": "Black"
+    },
+    "rating": 4.6,
+    "review_count": 1460,
+    "review_summary": "No-roll waistband and supportive fit."
+  },
+  {
+    "product_id": "WMN708",
+    "name": "Cable-Knit Open Cardigan",
+    "category": "womens_clothing",
+    "brand": "PeakWear",
+    "price": 2199,
+    "currency": "INR",
+    "description": "Cozy longline cable-knit cardigan with side pockets.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Acrylic Wool",
+      "fit": "Relaxed",
+      "color": "Oatmeal"
+    },
+    "rating": 4.5,
+    "review_count": 510,
+    "review_summary": "Warm layering for chilly mornings."
+  },
+  {
+    "product_id": "WMN709",
+    "name": "Tailored Double-Breasted Blazer",
+    "category": "womens_clothing",
+    "brand": "UrbanThread",
+    "price": 3999,
+    "currency": "INR",
+    "description": "Structured tailored blazer with satin lining.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Poly Viscose",
+      "fit": "Tailored",
+      "color": "Ivory"
+    },
+    "rating": 4.6,
+    "review_count": 360,
+    "review_summary": "Crisp shoulders for formal presentations."
+  },
+  {
+    "product_id": "WMN710",
+    "name": "Pleated Georgette Midi Skirt",
+    "category": "womens_clothing",
+    "brand": "BloomWear",
+    "price": 1499,
+    "currency": "INR",
+    "description": "Elasticated-waist accordion pleated midi skirt.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Georgette",
+      "fit": "Flared",
+      "color": "Emerald"
+    },
+    "rating": 4.4,
+    "review_count": 470,
+    "review_summary": "Holds pleats well and moves gracefully."
+  },
+  {
+    "product_id": "WMN711",
+    "name": "Ribbed Mock-Neck Crop Top",
+    "category": "womens_clothing",
+    "brand": "StreetVibe",
+    "price": 799,
+    "currency": "INR",
+    "description": "Stretchy ribbed cotton-blend mock-neck top.",
+    "specs": {
+      "size": "XS/S/M/L",
+      "fabric": "Cotton Rib",
+      "fit": "Fitted",
+      "color": "Rust"
+    },
+    "rating": 4.4,
+    "review_count": 890,
+    "review_summary": "Pairs well with high-rise jeans."
+  },
+  {
+    "product_id": "WMN712",
+    "name": "Banarasi Organza Dupatta Suit",
+    "category": "womens_clothing",
+    "brand": "HeritageLoom",
+    "price": 3299,
+    "currency": "INR",
+    "description": "Three-piece ethnic suit with sheer Banarasi organza dupatta.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Chanderi + Organza",
+      "fit": "Regular",
+      "color": "Lavender"
+    },
+    "rating": 4.6,
+    "review_count": 540,
+    "review_summary": "Elegant festive ensemble."
+  },
+  {
+    "product_id": "WMN713",
+    "name": "Classic Belted Trench Coat",
+    "category": "womens_clothing",
+    "brand": "PeakWear",
+    "price": 4999,
+    "currency": "INR",
+    "description": "Water-resistant double-breasted mid-length trench coat.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Cotton Gabardine",
+      "fit": "Regular",
+      "color": "Camel"
+    },
+    "rating": 4.7,
+    "review_count": 310,
+    "review_summary": "Timeless silhouette and sturdy belt."
+  },
+  {
+    "product_id": "WMN714",
+    "name": "Relaxed Linen Wide-Leg Trousers",
+    "category": "womens_clothing",
+    "brand": "CoastalWeave",
+    "price": 1999,
+    "currency": "INR",
+    "description": "Breathable high-waist wide-leg linen trousers.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Linen Blend",
+      "fit": "Wide-Leg",
+      "color": "Sand"
+    },
+    "rating": 4.5,
+    "review_count": 450,
+    "review_summary": "Breezy comfort for travel and summer."
+  },
+  {
+    "product_id": "WMN715",
+    "name": "Sequin Evening Party Gown",
+    "category": "womens_clothing",
+    "brand": "BloomWear",
+    "price": 3799,
+    "currency": "INR",
+    "description": "Floor-length evening gown with subtle sequin bodice.",
+    "specs": {
+      "size": "S/M/L",
+      "fabric": "Georgette",
+      "fit": "A-Line",
+      "color": "Midnight"
+    },
+    "rating": 4.5,
+    "review_count": 290,
+    "review_summary": "Comfortable lining and subtle sparkle."
+  },
+  {
+    "product_id": "WMN716",
+    "name": "Zip-Front Sports Bra",
+    "category": "womens_clothing",
+    "brand": "ActivePulse",
+    "price": 999,
+    "currency": "INR",
+    "description": "Medium-to-high impact front-zipper workout bra.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Polyester Elastane",
+      "fit": "Fitted",
+      "color": "Coral"
+    },
+    "rating": 4.4,
+    "review_count": 710,
+    "review_summary": "Easy to wear and remove post-workout."
+  },
+  {
+    "product_id": "WMN717",
+    "name": "Oversized Boyfriend Denim Shirt",
+    "category": "womens_clothing",
+    "brand": "DenimWorks",
+    "price": 1699,
+    "currency": "INR",
+    "description": "Soft enzyme-washed chambray denim shirt.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Cotton Chambray",
+      "fit": "Oversized",
+      "color": "Ice Blue"
+    },
+    "rating": 4.5,
+    "review_count": 580,
+    "review_summary": "Versatile as a shirt or light jacket."
+  },
+  {
+    "product_id": "WMN718",
+    "name": "Handloom Cotton Mulmul Saree",
+    "category": "womens_clothing",
+    "brand": "HeritageLoom",
+    "price": 2199,
+    "currency": "INR",
+    "description": "Featherlight handloom mulmul cotton saree with contrast pallu.",
+    "specs": {
+      "size": "Free Size",
+      "fabric": "Mulmul Cotton",
+      "fit": "Draped",
+      "color": "Mustard"
+    },
+    "rating": 4.6,
+    "review_count": 620,
+    "review_summary": "Softest drape for all-day comfort."
+  },
+  {
+    "product_id": "WMN719",
+    "name": "Fleece Oversized Sweatshirt",
+    "category": "womens_clothing",
+    "brand": "StreetVibe",
+    "price": 1499,
+    "currency": "INR",
+    "description": "Soft fleece drop-shoulder pullover sweatshirt.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Cotton Fleece",
+      "fit": "Oversized",
+      "color": "Sage"
+    },
+    "rating": 4.5,
+    "review_count": 810,
+    "review_summary": "Cozy fleece inside with neat cuffs."
+  },
+  {
+    "product_id": "WMN720",
+    "name": "Modal Satin Pajama Co-ord Set",
+    "category": "womens_clothing",
+    "brand": "ThreadCraft",
+    "price": 1599,
+    "currency": "INR",
+    "description": "2-piece short-sleeve shirt and drawstring pajama set.",
+    "specs": {
+      "size": "S/M/L/XL",
+      "fabric": "Modal Satin",
+      "fit": "Relaxed",
+      "color": "Dusty Rose"
+    },
+    "rating": 4.6,
+    "review_count": 650,
+    "review_summary": "Silky-soft and cool against skin."
+  },
+  {
+    "product_id": "KID801",
+    "name": "Dino Print Organic Cotton Tee",
+    "category": "kids_clothing",
+    "brand": "LittleSprout",
+    "price": 499,
+    "currency": "INR",
+    "description": "100% organic cotton graphic t-shirt for boys and girls.",
+    "specs": {
+      "age_group": "4-10 Years",
+      "fabric": "Organic Cotton",
+      "fit": "Regular",
+      "color": "Mint"
+    },
+    "rating": 4.6,
+    "review_count": 840,
+    "review_summary": "Soft tagless neck for sensitive skin."
+  },
+  {
+    "product_id": "KID802",
+    "name": "Floral Smocked Cotton Frock",
+    "category": "kids_clothing",
+    "brand": "LittleSprout",
+    "price": 999,
+    "currency": "INR",
+    "description": "Sleeveless smocked bodice summer dress with cotton lining.",
+    "specs": {
+      "age_group": "2-8 Years",
+      "fabric": "100% Cotton",
+      "fit": "Flared",
+      "color": "Yellow"
+    },
+    "rating": 4.7,
+    "review_count": 670,
+    "review_summary": "Bright cheerful print and airy fit."
+  },
+  {
+    "product_id": "KID803",
+    "name": "Denim Bib Dungaree Set",
+    "category": "kids_clothing",
+    "brand": "TinyTrends",
+    "price": 1399,
+    "currency": "INR",
+    "description": "Soft stretch denim dungaree with striped cotton tee.",
+    "specs": {
+      "age_group": "2-7 Years",
+      "fabric": "Cotton Denim",
+      "fit": "Relaxed",
+      "color": "Blue"
+    },
+    "rating": 4.6,
+    "review_count": 590,
+    "review_summary": "Adjustable straps grow with the child."
+  },
+  {
+    "product_id": "KID804",
+    "name": "Fleece Character Zip Hoodie",
+    "category": "kids_clothing",
+    "brand": "CozyCub",
+    "price": 1199,
+    "currency": "INR",
+    "description": "Warm fleece zip-up jacket with ribbed hem and hood.",
+    "specs": {
+      "age_group": "4-12 Years",
+      "fabric": "Cotton Fleece",
+      "fit": "Regular",
+      "color": "Navy"
+    },
+    "rating": 4.5,
+    "review_count": 720,
+    "review_summary": "Keeps kids warm without feeling bulky."
+  },
+  {
+    "product_id": "KID805",
+    "name": "Boys Cotton Kurta Pyjama Set",
+    "category": "kids_clothing",
+    "brand": "VastraJunior",
+    "price": 1299,
+    "currency": "INR",
+    "description": "Festive printed cotton kurta with elasticated pyjama.",
+    "specs": {
+      "age_group": "3-12 Years",
+      "fabric": "100% Cotton",
+      "fit": "Regular",
+      "color": "Royal Blue"
+    },
+    "rating": 4.6,
+    "review_count": 510,
+    "review_summary": "Comfortable for long family functions."
+  },
+  {
+    "product_id": "KID806",
+    "name": "Girls Lehenga Choli Ethnic Set",
+    "category": "kids_clothing",
+    "brand": "VastraJunior",
+    "price": 1899,
+    "currency": "INR",
+    "description": "Ready-to-wear embroidered choli and flared lehenga.",
+    "specs": {
+      "age_group": "3-12 Years",
+      "fabric": "Silk Cotton",
+      "fit": "Flared",
+      "color": "Magenta"
+    },
+    "rating": 4.7,
+    "review_count": 480,
+    "review_summary": "Easy drawstring waist and soft lining."
+  },
+  {
+    "product_id": "KID807",
+    "name": "Active Mesh Sports Shorts Pack",
+    "category": "kids_clothing",
+    "brand": "ActiveJunior",
+    "price": 799,
+    "currency": "INR",
+    "description": "Pack of 2 quick-dry athletic shorts with elastic waist.",
+    "specs": {
+      "age_group": "6-14 Years",
+      "fabric": "Polyester Mesh",
+      "fit": "Athletic",
+      "color": "Black/Grey"
+    },
+    "rating": 4.4,
+    "review_count": 630,
+    "review_summary": "Great for school sports and play."
+  },
+  {
+    "product_id": "KID808",
+    "name": "Stretch Jogger Track Pants",
+    "category": "kids_clothing",
+    "brand": "ActiveJunior",
+    "price": 899,
+    "currency": "INR",
+    "description": "Soft French terry joggers with reinforced knees.",
+    "specs": {
+      "age_group": "4-12 Years",
+      "fabric": "French Terry",
+      "fit": "Tapered",
+      "color": "Olive"
+    },
+    "rating": 4.5,
+    "review_count": 790,
+    "review_summary": "Holds up well to playground rough-and-tumble."
+  },
+  {
+    "product_id": "KID809",
+    "name": "Hooded Waterproof Raincoat",
+    "category": "kids_clothing",
+    "brand": "RainBuddy",
+    "price": 999,
+    "currency": "INR",
+    "description": "Lightweight waterproof rain poncho jacket with reflective strip.",
+    "specs": {
+      "age_group": "4-12 Years",
+      "fabric": "PVC-FreeEVA",
+      "fit": "Relaxed",
+      "color": "Bright Yellow"
+    },
+    "rating": 4.5,
+    "review_count": 440,
+    "review_summary": "Fits easily over school backpacks."
+  },
+  {
+    "product_id": "KID810",
+    "name": "Polka Dot Tulle Party Dress",
+    "category": "kids_clothing",
+    "brand": "TinyTrends",
+    "price": 1599,
+    "currency": "INR",
+    "description": "Layered soft tulle party dress with satin sash.",
+    "specs": {
+      "age_group": "2-9 Years",
+      "fabric": "Tulle + Cotton Lining",
+      "fit": "A-Line",
+      "color": "Blush Pink"
+    },
+    "rating": 4.6,
+    "review_count": 520,
+    "review_summary": "Non-itchy cotton inner lining."
+  },
+  {
+    "product_id": "KID811",
+    "name": "Polo Collar School Uniform Tee",
+    "category": "kids_clothing",
+    "brand": "CampusWear",
+    "price": 599,
+    "currency": "INR",
+    "description": "Fade-resistant breathable cotton-poly polo shirt.",
+    "specs": {
+      "age_group": "5-14 Years",
+      "fabric": "Cotton Blend",
+      "fit": "Regular",
+      "color": "White"
+    },
+    "rating": 4.4,
+    "review_count": 910,
+    "review_summary": "Stain-resistant and easy to iron."
+  },
+  {
+    "product_id": "KID812",
+    "name": "Quilted Sleeveless Puffer Vest",
+    "category": "kids_clothing",
+    "brand": "CozyCub",
+    "price": 1099,
+    "currency": "INR",
+    "description": "Lightweight padded sleeveless gilet for layering.",
+    "specs": {
+      "age_group": "4-12 Years",
+      "fabric": "Polyester",
+      "fit": "Regular",
+      "color": "Red"
+    },
+    "rating": 4.5,
+    "review_count": 360,
+    "review_summary": "Warm core layer over full-sleeve tees."
+  },
+  {
+    "product_id": "KID813",
+    "name": "Cotton Sleepsuit Romper 2-Pack",
+    "category": "kids_clothing",
+    "brand": "LittleSprout",
+    "price": 999,
+    "currency": "INR",
+    "description": "Two-way zip organic cotton footed sleepsuits for toddlers.",
+    "specs": {
+      "age_group": "0-24 Months",
+      "fabric": "Organic Cotton",
+      "fit": "Snug",
+      "color": "Pastel Star"
+    },
+    "rating": 4.8,
+    "review_count": 1120,
+    "review_summary": "Two-way zip makes diaper changes effortless."
+  },
+  {
+    "product_id": "KID814",
+    "name": "Striped Knitted Pullover Sweater",
+    "category": "kids_clothing",
+    "brand": "CozyCub",
+    "price": 1149,
+    "currency": "INR",
+    "description": "Soft acrylic-cotton knit crewneck sweater.",
+    "specs": {
+      "age_group": "3-10 Years",
+      "fabric": "Cotton Knit",
+      "fit": "Regular",
+      "color": "Navy/White"
+    },
+    "rating": 4.5,
+    "review_count": 410,
+    "review_summary": "Zero itchiness and machine washable."
+  },
+  {
+    "product_id": "KID815",
+    "name": "Elastic-Waist Chino Shorts",
+    "category": "kids_clothing",
+    "brand": "TinyTrends",
+    "price": 699,
+    "currency": "INR",
+    "description": "Breathable cotton twill shorts with adjustable inner waist.",
+    "specs": {
+      "age_group": "4-12 Years",
+      "fabric": "Cotton Twill",
+      "fit": "Regular",
+      "color": "Khaki"
+    },
+    "rating": 4.4,
+    "review_count": 530,
+    "review_summary": "Smart look for birthdays and outings."
+  },
+  {
+    "product_id": "KID816",
+    "name": "Glow-in-Dark Space Pajama Set",
+    "category": "kids_clothing",
+    "brand": "CozyCub",
+    "price": 849,
+    "currency": "INR",
+    "description": "100% cotton full-sleeve tee and pajama nightwear set.",
+    "specs": {
+      "age_group": "3-11 Years",
+      "fabric": "100% Cotton",
+      "fit": "Snug",
+      "color": "Space Blue"
+    },
+    "rating": 4.7,
+    "review_count": 960,
+    "review_summary": "Kids love the glowing planet print."
+  },
+  {
+    "product_id": "KID817",
+    "name": "Checkered Cotton Casual Shirt",
+    "category": "kids_clothing",
+    "brand": "TinyTrends",
+    "price": 799,
+    "currency": "INR",
+    "description": "Roll-up sleeve yarn-dyed cotton check shirt.",
+    "specs": {
+      "age_group": "4-12 Years",
+      "fabric": "100% Cotton",
+      "fit": "Regular",
+      "color": "Red Check"
+    },
+    "rating": 4.5,
+    "review_count": 470,
+    "review_summary": "Soft fabric and neat collar."
+  },
+  {
+    "product_id": "KID818",
+    "name": "Soft Denim Jeggings",
+    "category": "kids_clothing",
+    "brand": "LittleSprout",
+    "price": 749,
+    "currency": "INR",
+    "description": "Pull-on stretch denim jeggings with faux front pockets.",
+    "specs": {
+      "age_group": "3-11 Years",
+      "fabric": "Cotton Elastane",
+      "fit": "Slim",
+      "color": "Dark Blue"
+    },
+    "rating": 4.5,
+    "review_count": 680,
+    "review_summary": "Stretchy like leggings, looks like jeans."
+  },
+  {
+    "product_id": "KID819",
+    "name": "Thermal Innerwear Top & Bottom",
+    "category": "kids_clothing",
+    "brand": "CozyCub",
+    "price": 799,
+    "currency": "INR",
+    "description": "Warm brushed cotton-rich thermal base layer set.",
+    "specs": {
+      "age_group": "3-12 Years",
+      "fabric": "Cotton Thermal",
+      "fit": "Fitted",
+      "color": "Cream"
+    },
+    "rating": 4.6,
+    "review_count": 820,
+    "review_summary": "Thin enough to wear under uniforms."
+  },
+  {
+    "product_id": "KID820",
+    "name": "Cartoon Print Hooded Bathrobe",
+    "category": "kids_clothing",
+    "brand": "LittleSprout",
+    "price": 949,
+    "currency": "INR",
+    "description": "100% terry cotton absorbent hooded bathrobe with belt.",
+    "specs": {
+      "age_group": "2-8 Years",
+      "fabric": "Terry Cotton",
+      "fit": "Relaxed",
+      "color": "Aqua"
+    },
+    "rating": 4.6,
+    "review_count": 490,
+    "review_summary": "Plush and fast-drying after bath."
   }
 ]

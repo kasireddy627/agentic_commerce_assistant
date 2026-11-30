@@ -8,7 +8,20 @@ def render_store_view(client: APIClient) -> None:
 
     col_f1, col_f2, col_f3 = st.columns([2, 2, 3])
     with col_f1:
-        category = st.selectbox("Category", ["All", "laptop", "smartphone", "headphones"])
+        category = st.selectbox(
+            "Category",
+            [
+                "All",
+                "laptop",
+                "smartphone",
+                "headphones",
+                "electronics_gadgets",
+                "household_appliances",
+                "mens_clothing",
+                "womens_clothing",
+                "kids_clothing",
+            ],
+        )
     with col_f2:
         max_price = st.number_input("Max Price (INR, 0 = Any)", min_value=0, value=0, step=5000)
     with col_f3:

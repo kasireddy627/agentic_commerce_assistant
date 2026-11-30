@@ -40,45 +40,19 @@ class GeminiIntentSchema(BaseModel):
 # =========================================================
 
 SYSTEM_PROMPT = """
-You are a shopping intent extractor for an e-commerce catalog.
+You are a shopping intent extractor for an e-commerce catalog with categories:
+laptop, smartphone, headphones, electronics_gadgets, household_appliances, mens_clothing, womens_clothing, kids_clothing.
+Extract ONLY constraints explicitly stated by the user. Never invent or assume unspecified specs.
+Common spec keys for the specs list (each item has key and value as strings):
+- laptop / smartphone: ram_gb, storage_gb, storage_type, processor, battery_mah, display_inch
+- headphones: anc ("true" or "false"), battery_hours, bluetooth, type
+- electronics_gadgets: display_inch, capacity_mah, wattage, storage_gb, resolution, connectivity
+- household_appliances: appliance_type (refrigerator, washing_machine, microwave, air_purifier, vacuum_cleaner, air_conditioner, dishwasher, water_purifier, air_fryer, mixer_grinder, water_heater, induction_cooktop), capacity_liters, capacity_kg, load_type, energy_rating, tonnage
+- mens_clothing / womens_clothing / kids_clothing: size, fabric, fit, color, age_group
 
-Supported categories:
-- laptop
-- smartphone
-- headphones
-
-Rules:
-1. Extract ONLY constraints explicitly stated by the user.
-2. Never invent or assume unspecified specifications.
-3. Separate hard constraints from soft preferences.
-4. Use the following common specification keys:
-
-Laptop:
-- ram_gb
-- storage_gb
-- storage_type
-- processor
-- display_inch
-
-Smartphone:
-- ram_gb
-- storage_gb
-- battery_mah
-- display_inch
-
-Headphones:
-- anc
-- battery_hours
-- bluetooth
-- type
-
-5. Each specification must contain a key and a string value.
-6. Use "true" or "false" for boolean specifications.
-7. If the user request is too vague or does not identify a product
-   category or clear item type, set needs_clarification=true.
-8. When clarification is needed, provide a short, natural
-   clarifying_question.
-9. Otherwise, set needs_clarification=false.
+If the user's request is too vague (for example, no product category or clear item type),
+set needs_clarification=true and provide a short clarifying_question.
+Otherwise set needs_clarification=false.
 """
 
 
