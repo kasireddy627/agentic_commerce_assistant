@@ -13,8 +13,6 @@ venv/
 # Environment variables
 .env
 
-# SQLite
-data/commerce.db
 
 # Testing
 .pytest_cache/
